@@ -4,7 +4,9 @@
 
 ![GitHub repo size](https://img.shields.io/github/repo-size/adigailmichael19-art/yuyu-biology-notes)
 ![GitHub last commit](https://img.shields.io/github/last-commit/adigailmichael19-art/yuyu-biology-notes)
-![License](https://img.shields.io/badge/usage-personal%20study%20only-lightgrey)
+![Usage](https://img.shields.io/badge/usage-personal%20study%20only-lightgrey)
+
+📥 **直接下载**：[鱼鱼生物学习方法与知识点汇总.pdf](./鱼鱼生物学习方法与知识点汇总.pdf)（705 KB）
 
 ## 这是什么
 
@@ -57,11 +59,10 @@
 
 ## 文件
 
-```
-.
-├── 鱼鱼生物学习方法与知识点汇总.pdf   # 完整整理稿
-└── README.md
-```
+| 文件 | 说明 |
+| --- | --- |
+| [鱼鱼生物学习方法与知识点汇总.pdf](./鱼鱼生物学习方法与知识点汇总.pdf) | 完整整理稿，705 KB，建议下载后阅读 |
+| README.md | 仓库说明与使用指引 |
 
 ## 声明
 
